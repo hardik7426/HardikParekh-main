@@ -46,7 +46,7 @@ const Hero = () => {
           }}>
               Hello! I'm Hardik Parekh, currently pursuing my B.Tech in Computer Engineering. 
               I'm a passionate Project Manager enthusiast with a strong foundation in Scrum (PSM), 
-              QA Automation, and Frontend & Web Development.
+              QA Automation, and Frontend & Mobile Application Developer.
             </p>
 
             {/* CTA Buttons with enhanced styling */}
